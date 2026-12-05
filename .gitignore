@@ -1,0 +1,9 @@
+# Python environment and cache
+.venv/
+__pycache__/
+
+# Debug frames: camera images of faces, never commit
+debug/
+
+# MediaPipe model: 3.6 MB, downloaded automatically by iris_tracker.py
+face_landmarker.task
